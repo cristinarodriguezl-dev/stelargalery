@@ -3,3 +3,7 @@ body {background-color: #0a0a0a; margin: 0; padding: 0; box-sizing: border-box;}
 img {width: 400px;}
 
 .gallery {display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 20px};
+
+
+@media screen (max-width:768px) {.gallery img {width: 45%;}}
+@media screen (max-width:390px) {.gallery img {width: 100%;}}
